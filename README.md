@@ -17,6 +17,7 @@ fails. Pasted into a ticket, that output carries tokens.
 - `.env` files keep comments, blank lines, `export` prefixes and quote style.
 - JSON input is walked recursively; arrays and nested objects are preserved.
 - `--keep N` leaves the first N characters of each masked value visible.
+- Empty values are left untouched and are not counted.
 
 ## Usage
 
